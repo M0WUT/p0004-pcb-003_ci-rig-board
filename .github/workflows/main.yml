@@ -1,0 +1,77 @@
+name: Kicad deployment
+on:
+  push:
+    branches: [ main ]
+jobs:
+  artifacts:
+    runs-on: ubuntu-latest
+    container:
+      image: kicad/kicad:10.0-full
+      options: --user root
+    steps:
+      - name: Everything
+        run: |
+          apt update
+          apt install -y python3-pip protobuf-compiler xvfb tree      
+          sed -i '/^Components:/{/contrib/!s/$/ contrib/}' /etc/apt/sources.list.d/debian.sources
+          echo "ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true" | debconf-set-selections
+          apt-get update
+          DEBIAN_FRONTEND=noninteractive apt-get install -y ttf-mscorefonts-installer fontconfig
+          fc-cache -f
+          fc-match -f '%{family}\n' Arial | grep -qi arial
+
+
+          HOME=/home/kicad/
+          cd
+
+          git clone --depth 1 ${{ github.server_url }}/${{ github.repository }} checkout
+          git clone --depth 1 https://github.com/M0WUT/p0002-lib-001_kicad-component-library.git wut-libraries
+          git clone --depth 1 https://github.com/openscopeproject/InteractiveHtmlBom.git ibom
+          git clone --depth 1 https://github.com/M0WUT/p0002-sw-001_kicad-releaser.git kicad_releaser
+          pip install --break-system-packages -r kicad_releaser/requirements.txt
+
+          mkdir build
+          chmod 777 build
+
+          cd checkout
+          Xvfb :1 &
+          export DISPLAY=:1
+          python3 ../kicad_releaser/releaser.py . ../build ../wut-libraries ${{secrets.MOUSER_API_KEY}} ${{secrets.FARNELL_API_KEY}}
+          # tree ../build
+          
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v7
+        with:
+          path: /home/kicad/build/
+
+  # Deploy job
+  deploy:
+    # Add a dependency to the build job
+    needs: artifacts
+    # Grant GITHUB_TOKEN the permissions required to make a Pages deployment
+    permissions:
+      pages: write      # to deploy to Pages
+      id-token: write   # to verify the deployment originates from an appropriate source
+
+    # Deploy to the github-pages environment
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+
+    # Specify runner + deployment step
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
+
+      - name: Webpage URL
+        run: echo ${{ steps.deployment.outputs.page_url }}
+
+    
+      
+      
+
+      
+          
