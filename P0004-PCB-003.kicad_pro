@@ -50,7 +50,23 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.5,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
         }
       },
       "diff_pair_dimensions": [],
@@ -156,6 +172,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -167,6 +184,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -178,6 +196,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -496,13 +515,230 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "USB2",
+        "pcb_color": "rgb(36, 100, 44)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "",
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "USB3",
+        "pcb_color": "rgb(37, 54, 255)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "",
+        "wire_width": 6
       }
     ],
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": {
+      "0V": "rgb(27, 252, 255)",
+      "1V2": "rgb(192, 193, 9)",
+      "3V3": "rgb(255, 130, 17)"
+    },
+    "netclass_assignments": {
+      "/USB 3.0 Hub/TX0_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/TX0_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/TX1_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/TX1_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/TX2_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/TX2_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/TX3_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/TX3_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/TX4_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/TX4_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/TX5_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/TX5_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/TX6_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/TX6_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/TX7_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/TX7_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN1.D_N": [
+        "USB2"
+      ],
+      "/USB 3.0 Hub/USB_DN1.D_P": [
+        "USB2"
+      ],
+      "/USB 3.0 Hub/USB_DN1.RX_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN1.RX_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN1.TX_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN1.TX_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN2.D_N": [
+        "USB2"
+      ],
+      "/USB 3.0 Hub/USB_DN2.D_P": [
+        "USB2"
+      ],
+      "/USB 3.0 Hub/USB_DN2.RX_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN2.RX_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN2.TX_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN2.TX_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN3.D_N": [
+        "USB2"
+      ],
+      "/USB 3.0 Hub/USB_DN3.D_P": [
+        "USB2"
+      ],
+      "/USB 3.0 Hub/USB_DN3.RX_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN3.RX_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN3.TX_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN3.TX_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN4.D_N": [
+        "USB2"
+      ],
+      "/USB 3.0 Hub/USB_DN4.D_P": [
+        "USB2"
+      ],
+      "/USB 3.0 Hub/USB_DN4.RX_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN4.RX_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN4.TX_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN4.TX_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN5.D_N": [
+        "USB2"
+      ],
+      "/USB 3.0 Hub/USB_DN5.D_P": [
+        "USB2"
+      ],
+      "/USB 3.0 Hub/USB_DN5.RX_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN5.RX_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN5.TX_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN5.TX_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN6.D_N": [
+        "USB2"
+      ],
+      "/USB 3.0 Hub/USB_DN6.D_P": [
+        "USB2"
+      ],
+      "/USB 3.0 Hub/USB_DN6.RX_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN6.RX_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN6.TX_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN6.TX_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN7.D_N": [
+        "USB2"
+      ],
+      "/USB 3.0 Hub/USB_DN7.D_P": [
+        "USB2"
+      ],
+      "/USB 3.0 Hub/USB_DN7.RX_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN7.RX_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN7.TX_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_DN7.TX_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_UP.D_N": [
+        "USB2"
+      ],
+      "/USB 3.0 Hub/USB_UP.D_P": [
+        "USB2"
+      ],
+      "/USB 3.0 Hub/USB_UP.RX_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_UP.RX_P": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_UP.TX_N": [
+        "USB3"
+      ],
+      "/USB 3.0 Hub/USB_UP.TX_P": [
+        "USB3"
+      ]
+    },
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -593,7 +829,17 @@
       "sort_asc": true,
       "sort_field": "Reference"
     },
-    "bus_aliases": {},
+    "bus_aliases": {
+      "USB3": [
+        "D_P",
+        "D_N",
+        "TX_P",
+        "TX_N",
+        "RX_P",
+        "RX_N",
+        "PRT_CTL"
+      ]
+    },
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -634,13 +880,17 @@
         "uuid": "acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
       }
     ],
-    "used_designators": "#PWR2-3,A1,CN1-3,J1-2,U1-3",
+    "used_designators": "#PWR2-19,A1,C1-41,CN1-3,D1,J1-2,LD1-8,R1-20,RG1,U1-3,XT1,ZD1",
     "variants": []
   },
   "sheets": [
     [
       "acdb93e6-9aa6-4a78-8a68-9d0ae3318f45",
       "P${WUT_PROJECT_NUMBER}-PCB-${WUT_BOARD_NUMBER}"
+    ],
+    [
+      "2ff6a8d5-6542-47f5-b676-ebbdc39f2844",
+      "USB 3.0 Hub"
     ]
   ],
   "text_variables": {
