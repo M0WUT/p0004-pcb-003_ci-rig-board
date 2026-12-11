@@ -397,6 +397,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 63.5) (xy 271.78 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e7c2908-774d-41a4-a9ce-1fdf71130d9c")
+	)
+	(wire
+		(pts
 			(xy 262.89 262.89) (xy 262.89 256.54)
 		)
 		(stroke
@@ -885,6 +895,52 @@
 		)
 	)
 	(sheet
+		(at 294.64 137.16)
+		(size 73.66 55.88)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "198ffaec-eb59-401a-95e8-ac22e6eaeaf3")
+		(property "Sheetname" "CPLD"
+			(at 294.64 136.4484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "cpld.kicad_sch"
+			(at 294.64 193.6246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "P0004-PCB-003"
+				(path "/acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 152.4 50.8)
 		(size 76.2 152.4)
 		(exclude_from_sim no)
@@ -992,10 +1048,106 @@
 				(justify right)
 			)
 		)
+		(pin "USB_UP{USB3}" bidirectional
+			(at 152.4 63.5 180)
+			(uuid "9657df17-39fd-4291-9b31-94854701854b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBUS" input
+			(at 152.4 60.96 180)
+			(uuid "cd0f0f4e-0e73-415b-bae8-c65aa47ff4f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RESET_N" input
+			(at 152.4 114.3 180)
+			(uuid "93566da4-cb9d-40cd-bb13-eec0251dfac2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "P0004-PCB-003"
 				(path "/acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 271.78 53.34)
+		(size 81.28 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f26e1036-aa10-4eaa-b394-2dc7c79ea96e")
+		(property "Sheetname" "USB3 to Gb Ethernet"
+			(at 271.78 52.6284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_ethernet.kicad_sch"
+			(at 271.78 92.0246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RESET_N" input
+			(at 271.78 55.88 180)
+			(uuid "ecee047b-1867-4b96-8939-aa2faa861e6c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB{USB3}" bidirectional
+			(at 271.78 63.5 180)
+			(uuid "66cdc7d7-7388-4237-b445-b51cb318d743")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "P0004-PCB-003"
+				(path "/acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
+					(page "3")
 				)
 			)
 		)

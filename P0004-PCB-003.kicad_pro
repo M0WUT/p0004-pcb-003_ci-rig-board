@@ -737,6 +737,36 @@
       ],
       "/USB 3.0 Hub/USB_UP.TX_P": [
         "USB3"
+      ],
+      "/USB3 to Gb Ethernet/ETH0_N": [
+        "Ethernet"
+      ],
+      "/USB3 to Gb Ethernet/ETH0_P": [
+        "Ethernet"
+      ],
+      "/USB3 to Gb Ethernet/ETH1_N": [
+        "Ethernet"
+      ],
+      "/USB3 to Gb Ethernet/ETH1_P": [
+        "Ethernet"
+      ],
+      "/USB3 to Gb Ethernet/ETH2_N": [
+        "Ethernet"
+      ],
+      "/USB3 to Gb Ethernet/ETH2_P": [
+        "Ethernet"
+      ],
+      "/USB3 to Gb Ethernet/ETH3_N": [
+        "Ethernet"
+      ],
+      "/USB3 to Gb Ethernet/ETH3_P": [
+        "Ethernet"
+      ],
+      "Net-(U2-USB3_TXDM)": [
+        "USB3"
+      ],
+      "Net-(U2-USB3_TXDP)": [
+        "USB3"
       ]
     },
     "netclass_patterns": []
@@ -880,7 +910,7 @@
         "uuid": "acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
       }
     ],
-    "used_designators": "#PWR2-19,A1,C1-41,CN1-3,D1,J1-2,LD1-8,R1-20,RG1,U1-3,XT1,ZD1",
+    "used_designators": "#PWR2-59,A1,C1-82,CN1-3,D1,FB1-3,J1-2,L1,LD1-8,R1-33,RG1,U1-3,XT1-2,ZD1",
     "variants": []
   },
   "sheets": [
@@ -891,6 +921,14 @@
     [
       "2ff6a8d5-6542-47f5-b676-ebbdc39f2844",
       "USB 3.0 Hub"
+    ],
+    [
+      "f26e1036-aa10-4eaa-b394-2dc7c79ea96e",
+      "USB3 to Gb Ethernet"
+    ],
+    [
+      "198ffaec-eb59-401a-95e8-ac22e6eaeaf3",
+      "CPLD"
     ]
   ],
   "text_variables": {
