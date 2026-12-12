@@ -425,6 +425,16 @@
 		)
 		(uuid "b0766c20-bfc9-40b9-bd0e-c1a894437994")
 	)
+	(wire
+		(pts
+			(xy 353.06 63.5) (xy 368.3 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4928e3a-1357-4abd-91c4-549ff99879d6")
+	)
 	(symbol
 		(lib_id "Layout_WUT:M3_with_Vias")
 		(at 270.51 275.59 0)
@@ -1087,6 +1097,72 @@
 		)
 	)
 	(sheet
+		(at 368.3 53.34)
+		(size 35.56 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a9c4750b-f408-4713-86f3-6d3a3e39ffcd")
+		(property "Sheetname" "PoE Injector"
+			(at 368.3 52.6284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "poe.kicad_sch"
+			(at 368.3 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ETH_INT{Ethernet}" bidirectional
+			(at 368.3 63.5 180)
+			(uuid "74964f1a-5c0c-49c2-bffd-230685ff82d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "100M_DISABLE" input
+			(at 368.3 66.04 180)
+			(uuid "c4c17908-5b2e-4059-a424-6792bcca2dad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "P0004-PCB-003"
+				(path "/acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 271.78 53.34)
 		(size 81.28 38.1)
 		(exclude_from_sim no)
@@ -1142,6 +1218,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "ETH_INT{Ethernet}" bidirectional
+			(at 353.06 63.5 0)
+			(uuid "122e3bdc-a46d-4459-8430-53b5ce2ef756")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{ETH_INT_LINK_OD}" output
+			(at 353.06 66.04 0)
+			(uuid "6df06bba-4358-432c-aec6-fa2f871d0c68")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
