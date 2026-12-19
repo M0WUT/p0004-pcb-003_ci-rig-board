@@ -355,6 +355,26 @@
 		)
 		(uuid "13108bfb-334e-4079-8bc4-e944da570b5f")
 	)
+	(bus
+		(pts
+			(xy 266.7 175.26) (xy 279.4 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15f0bb1f-7ec6-49cf-856d-550dbf1544fd")
+	)
+	(bus
+		(pts
+			(xy 180.34 223.52) (xy 203.2 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "271700dd-e75f-4f39-8fb9-e56ebfdc81a7")
+	)
 	(wire
 		(pts
 			(xy 262.89 262.89) (xy 265.43 262.89)
@@ -397,16 +417,6 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 63.5) (xy 271.78 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e7c2908-774d-41a4-a9ce-1fdf71130d9c")
-	)
-	(wire
-		(pts
 			(xy 262.89 262.89) (xy 262.89 256.54)
 		)
 		(stroke
@@ -424,16 +434,6 @@
 			(type default)
 		)
 		(uuid "b0766c20-bfc9-40b9-bd0e-c1a894437994")
-	)
-	(wire
-		(pts
-			(xy 353.06 63.5) (xy 368.3 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4928e3a-1357-4abd-91c4-549ff99879d6")
 	)
 	(symbol
 		(lib_id "Layout_WUT:M3_with_Vias")
@@ -905,8 +905,298 @@
 		)
 	)
 	(sheet
-		(at 294.64 137.16)
-		(size 73.66 55.88)
+		(at 182.88 73.66)
+		(size 27.94 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "002326b1-b922-4e56-8a3f-e6d7774d2289")
+		(property "Sheetname" "USB3 to RGMII"
+			(at 182.88 72.9484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_rgmii.kicad_sch"
+			(at 182.88 86.9446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RESET_N" input
+			(at 182.88 76.2 180)
+			(uuid "2ae564d8-3407-4829-9b62-680fcacba325")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB{USB3}" bidirectional
+			(at 182.88 83.82 180)
+			(uuid "f1823696-b3b9-4bd4-a2d6-b7e4d103b877")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "P0004-PCB-003"
+				(path "/acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 279.4 22.86)
+		(size 63.5 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "02f3968a-d779-447b-9f9e-749c8a9e0e5d")
+		(property "Sheetname" "DUT USB Device Port Connection A"
+			(at 279.4 22.1484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "dut_usb_device.kicad_sch"
+			(at 279.4 51.3846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "P0004-PCB-003"
+				(path "/acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 45.72 208.28)
+		(size 63.5 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "081bb4d7-2abe-4ccc-9eec-dbd34e5c7c44")
+		(property "Sheetname" "PoE Power Supply Input"
+			(at 45.72 207.5684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "poe_supply.kicad_sch"
+			(at 45.72 246.9646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "P0004-PCB-003"
+				(path "/acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 279.4 205.74)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0ae5e6ea-1e67-44d2-ab48-0ed9ea62895a")
+		(property "Sheetname" "DUT uSD Connection"
+			(at 279.4 205.0284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "dut_usd.kicad_sch"
+			(at 279.4 236.8046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ETH_INT{Ethernet}" bidirectional
+			(at 279.4 215.9 180)
+			(uuid "a56d4b95-0099-42ac-ae4a-7f6a3eb5a84f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "100M_DISABLE" input
+			(at 279.4 218.44 180)
+			(uuid "09ee8d21-2b16-47bb-be2c-4ec25e0cc4dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "P0004-PCB-003"
+				(path "/acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 45.72 58.42)
+		(size 63.5 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "195217d2-c73d-4fa1-99b7-e885fb32e725")
+		(property "Sheetname" "USB-C UFP and PD"
+			(at 45.72 57.7084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_ufp.kicad_sch"
+			(at 45.72 99.6446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB{USB3}" bidirectional
+			(at 109.22 73.66 0)
+			(uuid "ab220fb2-8502-462c-8222-d377400a15c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBUS" output
+			(at 109.22 66.04 0)
+			(uuid "1e90f9ed-90ce-4a46-9a24-68d95227ccb1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "P0004-PCB-003"
+				(path "/acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 203.2 213.36)
+		(size 58.42 30.48)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -921,7 +1211,7 @@
 		)
 		(uuid "198ffaec-eb59-401a-95e8-ac22e6eaeaf3")
 		(property "Sheetname" "CPLD"
-			(at 294.64 136.4484 0)
+			(at 203.2 212.6484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -932,7 +1222,63 @@
 			)
 		)
 		(property "Sheetfile" "cpld.kicad_sch"
-			(at 294.64 193.6246 0)
+			(at 203.2 244.4246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SPI_CPLD{SPI}" input
+			(at 203.2 223.52 180)
+			(uuid "b6ae1ead-817d-420f-960c-4b1dd159bf8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "P0004-PCB-003"
+				(path "/acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 279.4 93.98)
+		(size 63.5 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "27b91c55-e121-44db-aea1-235c889a9d6f")
+		(property "Sheetname" "DUT USB Host Port Connection A"
+			(at 279.4 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "dut_usb_host.kicad_sch"
+			(at 279.4 122.5046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -945,14 +1291,80 @@
 		(instances
 			(project "P0004-PCB-003"
 				(path "/acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
-					(page "4")
+					(page "13")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 152.4 50.8)
-		(size 76.2 152.4)
+		(at 124.46 213.36)
+		(size 55.88 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2c380e51-3908-4fa0-96c4-215fc4dd075b")
+		(property "Sheetname" "Microcontroller"
+			(at 124.46 212.6484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 124.46 244.4246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SPI_CPLD{SPI}" output
+			(at 180.34 223.52 0)
+			(uuid "b2482678-f00f-4504-906d-4f53e93e1496")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_HS{USB2}" input
+			(at 124.46 223.52 180)
+			(uuid "6d072763-12d6-47fc-8f96-7ef357f9746b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "P0004-PCB-003"
+				(path "/acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 134.62 66.04)
+		(size 40.64 88.9)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -967,7 +1379,7 @@
 		)
 		(uuid "2ff6a8d5-6542-47f5-b676-ebbdc39f2844")
 		(property "Sheetname" "USB 3.0 Hub"
-			(at 152.4 50.0884 0)
+			(at 134.62 65.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -978,7 +1390,7 @@
 			)
 		)
 		(property "Sheetfile" "usb_hub.kicad_sch"
-			(at 152.4 203.7846 0)
+			(at 134.62 155.5246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -989,7 +1401,7 @@
 			)
 		)
 		(pin "USB_DN4{USB3}" bidirectional
-			(at 228.6 114.3 0)
+			(at 175.26 129.54 0)
 			(uuid "58ab4a40-bb87-4794-8e04-0cf8b55cc6fa")
 			(effects
 				(font
@@ -999,7 +1411,7 @@
 			)
 		)
 		(pin "USB_DN5{USB3}" bidirectional
-			(at 228.6 119.38 0)
+			(at 175.26 134.62 0)
 			(uuid "ce7db514-5afe-4eb6-913a-4e699d4e840b")
 			(effects
 				(font
@@ -1009,7 +1421,7 @@
 			)
 		)
 		(pin "USB_DN6{USB3}" bidirectional
-			(at 228.6 127 0)
+			(at 175.26 142.24 0)
 			(uuid "0963d10d-2544-473a-b4cd-12fcb9cc54dd")
 			(effects
 				(font
@@ -1019,7 +1431,7 @@
 			)
 		)
 		(pin "USB_DN7{USB3}" bidirectional
-			(at 228.6 134.62 0)
+			(at 175.26 149.86 0)
 			(uuid "3dc635fe-214a-4ba5-82ba-1a616785d102")
 			(effects
 				(font
@@ -1029,7 +1441,7 @@
 			)
 		)
 		(pin "USB_DN2{USB3}" bidirectional
-			(at 228.6 68.58 0)
+			(at 175.26 83.82 0)
 			(uuid "a868e444-e70d-4f4e-bb06-6b50d84e3f8c")
 			(effects
 				(font
@@ -1039,7 +1451,7 @@
 			)
 		)
 		(pin "USB_DN3{USB3}" bidirectional
-			(at 228.6 73.66 0)
+			(at 175.26 88.9 0)
 			(uuid "70a8a42f-4f23-4f0f-b3be-1030d28ddc96")
 			(effects
 				(font
@@ -1049,7 +1461,7 @@
 			)
 		)
 		(pin "USB_DN1{USB3}" bidirectional
-			(at 228.6 63.5 0)
+			(at 175.26 78.74 0)
 			(uuid "f2f79caa-53c6-4e19-8ca4-cc1e4ef5bb4e")
 			(effects
 				(font
@@ -1059,7 +1471,7 @@
 			)
 		)
 		(pin "USB_UP{USB3}" bidirectional
-			(at 152.4 63.5 180)
+			(at 134.62 78.74 180)
 			(uuid "9657df17-39fd-4291-9b31-94854701854b")
 			(effects
 				(font
@@ -1068,8 +1480,8 @@
 				(justify left)
 			)
 		)
-		(pin "VBUS" input
-			(at 152.4 60.96 180)
+		(pin "VBUS_DET" input
+			(at 134.62 76.2 180)
 			(uuid "cd0f0f4e-0e73-415b-bae8-c65aa47ff4f3")
 			(effects
 				(font
@@ -1079,7 +1491,7 @@
 			)
 		)
 		(pin "RESET_N" input
-			(at 152.4 114.3 180)
+			(at 134.62 129.54 180)
 			(uuid "93566da4-cb9d-40cd-bb13-eec0251dfac2")
 			(effects
 				(font
@@ -1097,8 +1509,202 @@
 		)
 	)
 	(sheet
-		(at 368.3 53.34)
-		(size 35.56 22.86)
+		(at 279.4 58.42)
+		(size 63.5 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "531ee996-1b91-4e3a-8867-b35cfba0f611")
+		(property "Sheetname" "DUT USB Device Port Connection B"
+			(at 279.4 57.7084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "dut_usb_device.kicad_sch"
+			(at 279.4 86.9446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "P0004-PCB-003"
+				(path "/acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 45.72 111.76)
+		(size 63.5 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5b381934-9421-43cd-8e46-3b1c9183bbfc")
+		(property "Sheetname" "DUT Power Supply Input"
+			(at 45.72 111.0484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "dut_supply.kicad_sch"
+			(at 45.72 150.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "P0004-PCB-003"
+				(path "/acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 279.4 129.54)
+		(size 63.5 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6f82a7a9-7639-44f9-91f2-f3ab5e7bb566")
+		(property "Sheetname" "DUT USB Host Port Connection B"
+			(at 279.4 128.8284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "dut_usb_host.kicad_sch"
+			(at 279.4 158.0646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "P0004-PCB-003"
+				(path "/acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 226.06 167.64)
+		(size 40.64 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "77fb3bdc-cc65-47cc-9ea6-433fab54d8b6")
+		(property "Sheetname" "Ethernet Switch"
+			(at 226.06 166.9284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ethernet_switch.kicad_sch"
+			(at 226.06 186.0046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ETH0{Ethernet}" output
+			(at 266.7 175.26 0)
+			(uuid "2cffe99b-5b85-4d52-8901-7f229f29ebb7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "P0004-PCB-003"
+				(path "/acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 279.4 165.1)
+		(size 63.5 30.48)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1112,8 +1718,8 @@
 			(color 0 0 0 0)
 		)
 		(uuid "a9c4750b-f408-4713-86f3-6d3a3e39ffcd")
-		(property "Sheetname" "PoE Injector"
-			(at 368.3 52.6284 0)
+		(property "Sheetname" "DUT Ethernet Connection (inc PoE Injector)"
+			(at 279.4 164.3884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1124,7 +1730,7 @@
 			)
 		)
 		(property "Sheetfile" "poe.kicad_sch"
-			(at 368.3 76.7846 0)
+			(at 279.4 196.1646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1135,7 +1741,7 @@
 			)
 		)
 		(pin "ETH_INT{Ethernet}" bidirectional
-			(at 368.3 63.5 180)
+			(at 279.4 175.26 180)
 			(uuid "74964f1a-5c0c-49c2-bffd-230685ff82d6")
 			(effects
 				(font
@@ -1145,7 +1751,7 @@
 			)
 		)
 		(pin "100M_DISABLE" input
-			(at 368.3 66.04 180)
+			(at 279.4 177.8 180)
 			(uuid "c4c17908-5b2e-4059-a424-6792bcca2dad")
 			(effects
 				(font
@@ -1163,8 +1769,8 @@
 		)
 	)
 	(sheet
-		(at 271.78 53.34)
-		(size 81.28 38.1)
+		(at 45.72 162.56)
+		(size 63.5 38.1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1177,9 +1783,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "f26e1036-aa10-4eaa-b394-2dc7c79ea96e")
-		(property "Sheetname" "USB3 to Gb Ethernet"
-			(at 271.78 52.6284 0)
+		(uuid "fdddd176-5103-4a0c-bd9c-4d34795d2633")
+		(property "Sheetname" "Board Power Supply Input"
+			(at 45.72 161.8484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1189,8 +1795,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "usb_ethernet.kicad_sch"
-			(at 271.78 92.0246 0)
+		(property "Sheetfile" "board_supply.kicad_sch"
+			(at 45.72 201.2446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1200,50 +1806,10 @@
 				(justify left top)
 			)
 		)
-		(pin "RESET_N" input
-			(at 271.78 55.88 180)
-			(uuid "ecee047b-1867-4b96-8939-aa2faa861e6c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "USB{USB3}" bidirectional
-			(at 271.78 63.5 180)
-			(uuid "66cdc7d7-7388-4237-b445-b51cb318d743")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "ETH_INT{Ethernet}" bidirectional
-			(at 353.06 63.5 0)
-			(uuid "122e3bdc-a46d-4459-8430-53b5ce2ef756")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "~{ETH_INT_LINK_OD}" output
-			(at 353.06 66.04 0)
-			(uuid "6df06bba-4358-432c-aec6-fa2f871d0c68")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(instances
 			(project "P0004-PCB-003"
 				(path "/acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
-					(page "3")
+					(page "10")
 				)
 			)
 		)

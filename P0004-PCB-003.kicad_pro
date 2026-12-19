@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -206,7 +212,9 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -233,7 +241,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -556,73 +569,169 @@
       "3V3": "rgb(255, 130, 17)"
     },
     "netclass_assignments": {
-      "/PoE Injector/ETH_EXT_TR0_N": [
+      "/DUT Ethernet Connection (inc PoE Injector)/ETH_EXT_TR0_N": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_EXT_TR0_P": [
+      "/DUT Ethernet Connection (inc PoE Injector)/ETH_EXT_TR0_P": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_EXT_TR1_N": [
+      "/DUT Ethernet Connection (inc PoE Injector)/ETH_EXT_TR1_N": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_EXT_TR1_P": [
+      "/DUT Ethernet Connection (inc PoE Injector)/ETH_EXT_TR1_P": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_EXT_TR2_N": [
+      "/DUT Ethernet Connection (inc PoE Injector)/ETH_EXT_TR2_N": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_EXT_TR2_P": [
+      "/DUT Ethernet Connection (inc PoE Injector)/ETH_EXT_TR2_P": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_EXT_TR3_P": [
+      "/DUT Ethernet Connection (inc PoE Injector)/ETH_EXT_TR3_P": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_INT.TR0_N": [
+      "/DUT Ethernet Connection (inc PoE Injector)/ETH_POE_TR0_N": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_INT.TR0_P": [
+      "/DUT Ethernet Connection (inc PoE Injector)/ETH_POE_TR0_P": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_INT.TR1_N": [
+      "/DUT Ethernet Connection (inc PoE Injector)/ETH_POE_TR1_N": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_INT.TR1_P": [
+      "/DUT Ethernet Connection (inc PoE Injector)/ETH_POE_TR1_P": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_INT.TR2_N": [
+      "/DUT Ethernet Connection (inc PoE Injector)/ETH_POE_TR2_N": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_INT.TR2_P": [
+      "/DUT Ethernet Connection (inc PoE Injector)/ETH_POE_TR2_P": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_INT.TR3_N": [
+      "/DUT Ethernet Connection (inc PoE Injector)/ETH_POE_TR3_N": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_INT.TR3_P": [
+      "/DUT Ethernet Connection (inc PoE Injector)/ETH_POE_TR3_P": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_POE_TR0_N": [
+      "/Ethernet Switch/ETH0.TR1_N": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_POE_TR0_P": [
+      "/Ethernet Switch/ETH0.TR1_P": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_POE_TR1_N": [
+      "/Ethernet Switch/ETH0.TR2_N": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_POE_TR1_P": [
+      "/Ethernet Switch/ETH0.TR2_P": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_POE_TR2_N": [
+      "/Ethernet Switch/ETH0.TR3_N": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_POE_TR2_P": [
+      "/Ethernet Switch/ETH0.TR3_P": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_POE_TR3_N": [
+      "/Ethernet Switch/ETH0.TR4_N": [
         "Ethernet"
       ],
-      "/PoE Injector/ETH_POE_TR3_P": [
+      "/Ethernet Switch/ETH0.TR4_P": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH1.TR1_N": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH1.TR1_P": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH1.TR2_N": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH1.TR2_P": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH1.TR3_N": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH1.TR3_P": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH1.TR4_N": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH1.TR4_P": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH2.TR1_N": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH2.TR1_P": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH2.TR2_N": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH2.TR2_P": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH2.TR3_N": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH2.TR3_P": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH2.TR4_N": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH2.TR4_P": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH3.TR1_N": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH3.TR1_P": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH3.TR2_N": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH3.TR2_P": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH3.TR3_N": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH3.TR3_P": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH3.TR4_N": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH3.TR4_P": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH4.TR1_N": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH4.TR1_P": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH4.TR2_N": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH4.TR2_P": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH4.TR3_N": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH4.TR3_P": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH4.TR4_N": [
+        "Ethernet"
+      ],
+      "/Ethernet Switch/ETH4.TR4_P": [
         "Ethernet"
       ],
       "/USB 3.0 Hub/TX0_N": [
@@ -817,10 +926,46 @@
       "/USB 3.0 Hub/USB_UP.TX_P": [
         "USB3"
       ],
-      "Net-(U2-USB3_TXDM)": [
+      "/USB-C UFP and PD/USB_UP.D_N": [
+        "USB2"
+      ],
+      "/USB-C UFP and PD/USB_UP.D_P": [
+        "USB2"
+      ],
+      "/USB-C UFP and PD/USB_UP.RX_N": [
         "USB3"
       ],
-      "Net-(U2-USB3_TXDP)": [
+      "/USB-C UFP and PD/USB_UP.RX_P": [
+        "USB3"
+      ],
+      "/USB-C UFP and PD/USB_UP.TX_N": [
+        "USB3"
+      ],
+      "/USB-C UFP and PD/USB_UP.TX_P": [
+        "USB3"
+      ],
+      "/USB3 to RGMII/USB.D_N": [
+        "USB2"
+      ],
+      "/USB3 to RGMII/USB.D_P": [
+        "USB2"
+      ],
+      "/USB3 to RGMII/USB.RX_N": [
+        "USB3"
+      ],
+      "/USB3 to RGMII/USB.RX_P": [
+        "USB3"
+      ],
+      "/USB3 to RGMII/USB.TX_N": [
+        "USB3"
+      ],
+      "/USB3 to RGMII/USB.TX_P": [
+        "USB3"
+      ],
+      "Net-(U9-USB3_TXDM)": [
+        "USB3"
+      ],
+      "Net-(U9-USB3_TXDP)": [
         "USB3"
       ]
     },
@@ -916,14 +1061,18 @@
     },
     "bus_aliases": {
       "Ethernet": [
-        "TR0_P",
-        "TR0_N",
         "TR1_P",
         "TR1_N",
         "TR2_P",
         "TR2_N",
         "TR3_P",
-        "TR3_N"
+        "TR3_N",
+        "TR4_P",
+        "TR4_N"
+      ],
+      "USB2": [
+        "D_P",
+        "D_N"
       ],
       "USB3": [
         "D_P",
@@ -975,7 +1124,7 @@
         "uuid": "acdb93e6-9aa6-4a78-8a68-9d0ae3318f45"
       }
     ],
-    "used_designators": "#PWR2-88,A1,C1-97,CN1-3,D1,FB1-3,J1-2,L1,LD1-8,Q1,R1-39,RG1,U1-7,XT1-2,ZD1",
+    "used_designators": "#PWR1-120,A1,C1-114,CN1-6,D1,FB1-3,H1-5,J1-2,L1,LD1-9,Q1,R1-49,RG1,U1-15,XT1-2,ZD1",
     "variants": []
   },
   "sheets": [
@@ -988,8 +1137,8 @@
       "USB 3.0 Hub"
     ],
     [
-      "f26e1036-aa10-4eaa-b394-2dc7c79ea96e",
-      "USB3 to Gb Ethernet"
+      "081bb4d7-2abe-4ccc-9eec-dbd34e5c7c44",
+      "PoE Power Supply Input"
     ],
     [
       "198ffaec-eb59-401a-95e8-ac22e6eaeaf3",
@@ -997,7 +1146,51 @@
     ],
     [
       "a9c4750b-f408-4713-86f3-6d3a3e39ffcd",
-      "PoE Injector"
+      "DUT Ethernet Connection (inc PoE Injector)"
+    ],
+    [
+      "195217d2-c73d-4fa1-99b7-e885fb32e725",
+      "USB-C UFP and PD"
+    ],
+    [
+      "2c380e51-3908-4fa0-96c4-215fc4dd075b",
+      "Microcontroller"
+    ],
+    [
+      "77fb3bdc-cc65-47cc-9ea6-433fab54d8b6",
+      "Ethernet Switch"
+    ],
+    [
+      "002326b1-b922-4e56-8a3f-e6d7774d2289",
+      "USB3 to RGMII"
+    ],
+    [
+      "fdddd176-5103-4a0c-bd9c-4d34795d2633",
+      "Board Power Supply Input"
+    ],
+    [
+      "5b381934-9421-43cd-8e46-3b1c9183bbfc",
+      "DUT Power Supply Input"
+    ],
+    [
+      "531ee996-1b91-4e3a-8867-b35cfba0f611",
+      "DUT USB Device Port Connection B"
+    ],
+    [
+      "27b91c55-e121-44db-aea1-235c889a9d6f",
+      "DUT USB Host Port Connection A"
+    ],
+    [
+      "6f82a7a9-7639-44f9-91f2-f3ab5e7bb566",
+      "DUT USB Host Port Connection B"
+    ],
+    [
+      "02f3968a-d779-447b-9f9e-749c8a9e0e5d",
+      "DUT USB Device Port Connection A"
+    ],
+    [
+      "0ae5e6ea-1e67-44d2-ab48-0ed9ea62895a",
+      "DUT uSD Connection"
     ]
   ],
   "text_variables": {
@@ -1020,6 +1213,16 @@
     "meta": {
       "version": 0
     },
-    "tuning_profiles_impedance_geometric": []
+    "tuning_profiles_impedance_geometric": [
+      {
+        "enable_time_domain_tuning": false,
+        "layer_entries": [],
+        "profile_name": "RGMII",
+        "target_impedance": 0.0,
+        "type": 0,
+        "via_overrides": [],
+        "via_prop_delay": 0
+      }
+    ]
   }
 }
